@@ -17,7 +17,7 @@ The scenarios below use the Given / When / Then format.
 
 ## 2. Acceptance Criteria
 
-### US-01: View Overall Customer Churn
+### AC-01/US-01: View Overall Customer Churn
 
 **Related Requirement:** FR-01
 
@@ -36,7 +36,7 @@ When the Retention Manager opens the dashboard
 Then the total customer count, churned customer count and churn rate should be displayed
 ```
 
-### US-02: Analyse Churn by Customer Segments
+### AC-02/US-02: Analyse Churn by Customer Segments
 
 **Related Requirement:** FR-02
 
@@ -55,7 +55,7 @@ When the Business Analyst selects a contract type
 Then the dashboard should display the relevant churn metrics for that contract type
 ```
 
-### US-03: Monitor Monthly Revenue Exposure
+### AC-03/US-03: Monitor Monthly Revenue Exposure
 
 **Related Requirement:** FR-03
 
@@ -73,7 +73,7 @@ When the Finance Manager opens the revenue exposure report
 Then the report should display monthly revenue exposure based on the approved business definition
 ```
 
-### US-04: Review Potentially High-Risk Customers
+### AC-04/US-04: Review Potentially High-Risk Customers
 
 **Related Requirement:** FR-04
 
@@ -92,7 +92,7 @@ When the Retention Agent opens the high-risk customer review
 Then the system should display eligible customer records with their corresponding risk indicators
 ```
 
-### US-05: Validate Reporting Data
+### AC-05/US-05: Validate Reporting Data
 
 **Related Requirement:** FR-05
 
@@ -111,7 +111,7 @@ When the Data Analyst runs the validation process
 Then missing values, duplicate records and invalid data should be identified and reported
 ```
 
-### US-06: Track Retention Follow-Up Activities
+### AC-06/US-06: Track Retention Follow-Up Activities
 
 **Related Requirement:** FR-06
 
@@ -130,7 +130,7 @@ When the Retention Manager opens the follow-up report
 Then the report should display available customer follow-up statuses and outcomes
 ```
 
-### US-07: Filter and Explore Dashboard Reports
+### AC-07/US-07: Filter and Explore Dashboard Reports
 
 **Related Requirement:** FR-07
 
@@ -149,7 +149,7 @@ When the Management User selects a customer segment filter
 Then the relevant dashboard visuals should update to reflect the selected segment
 ```
 
-### US-08: Access Customer Information Securely
+### AC-08/US-08: Access Customer Information Securely
 
 **Related Requirement:** FR-08
 
